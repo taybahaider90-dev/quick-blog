@@ -1,0 +1,65 @@
+# --------------------------
+# Node.js / Server ignores
+# --------------------------
+server/node_modules/
+server/.env
+server/.env.local
+server/dist/
+server/build/
+server/npm-debug.log*
+server/yarn-debug.log*
+server/yarn-error.log*
+
+# Logs
+server/logs
+server/*.log
+
+# --------------------------
+# Client ignores
+# --------------------------
+client/node_modules/
+client/.env
+client/.env.local
+client/dist/
+client/build/
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# React/Next/Vite Cache
+client/.cache/
+client/.next/
+client/.vite/
+
+# --------------------------
+# Global ignores
+# --------------------------
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.*.local
+
+# Output / build
+dist/
+build/
+
+# Dependencies (in case)
+node_modules/
+
+# Misc
+*.zip
+*.tar
+*.gz
